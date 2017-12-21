@@ -8,16 +8,19 @@ Sample State
         id: 1,
         name: "bird watchers",
         member_ids: [11, 23, 25],
+        event_ids: [2, 25],
       },
       2: {
         id: 2,
         name: "Hiking club",
         member_ids: [13, 2, 25],
+        event_ids: [11, 6],
       },
       3: {
         id: 3,
         name: "Learn Spanish",
         member_ids: [11, 2, 25, 13, 23],
+        event_ids: [3, 4],
       }
     },
     users: {
@@ -39,7 +42,6 @@ Sample State
       11: {
         id: 11,
         group_id: 2,
-        
       }
       23: {
         id: 23,
