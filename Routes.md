@@ -19,6 +19,7 @@
   * POST /api/events - create an event
   * PUT /api/events/:id - edit an event
   * DELETE /api/events/:id - delete an event
+
 Frontend Routes
 ***
 * /login
