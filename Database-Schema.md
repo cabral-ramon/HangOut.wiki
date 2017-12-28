@@ -1,6 +1,6 @@
 # users
 ***
-| **Column Name** | **data type **| **details **              |
+| Column Name     | data type     | details                   |
 | --------------- | ------------- | ------------------------- |
 | id              | integer       | not null, primary key     |
 | username        | string        | not null, indexed, unique |
@@ -13,7 +13,7 @@
 
 # groups
 ***
-| **Column Name** | **data type **| **details **              |
+| Column Name     | data type     | details                   |
 | --------------- | ------------- | ------------------------- |
 | id              | integer       | not null, primary key     |
 | groupname       | string        | not null                  |
@@ -24,7 +24,7 @@
 
 # group memberships
 ***
-| **Column Name** | **data type **| **details **                   |
+| Column Name     | data type     | details                        |
 | --------------- | ------------- | ------------------------------ |
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
@@ -34,7 +34,7 @@
 
 # events
 ***
-| **Column Name** | **data type **| **details **                   |
+| Column Name     | data type     | details                        |
 | --------------- | ------------- | ------------------------------ |
 | id              | integer       | not null, primary key          |
 | eventname       | string        | not null                       |
@@ -47,7 +47,7 @@
 
 #event RSVP
 ***
-| **Column Name** | **data type **| **details **                   |
+| Column Name     | data type     | details                        |
 | --------------- | ------------- | ------------------------------ |
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
