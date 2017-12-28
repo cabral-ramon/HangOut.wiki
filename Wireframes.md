@@ -17,7 +17,7 @@
 ***
 
 ## Event show page
-![](https://github.com/cabral-ramon/HangOut/blob/master/Mockups/Event%20Show%20page.png
+![](https://github.com/cabral-ramon/HangOut/blob/master/Mockups/Event%20Show%20page.png)
 
 ***
 
