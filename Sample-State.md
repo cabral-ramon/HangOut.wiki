@@ -42,14 +42,17 @@ Sample State
       11: {
         id: 11,
         group_id: 2,
+        rsvp_ids: [11, 23, 25],
       }
       23: {
         id: 23,
         group_id: 2,
+        rsvp_ids: [11, 23, 25],
       },
       25: {
         id: 25,
         group_id: 1,
+        rsvp_ids: [11, 23, 25],
       }
     }
   },
