@@ -2,7 +2,7 @@ Sample State
 
 ```
 {
-  entities: {
+  
     groups: {
       1: {
         id: 1,
@@ -23,7 +23,7 @@ Sample State
         event_ids: [3, 4],
       }
     },
-    users: {
+    members: {
       11: {
         id: 11,
         username: "blue_macaw",
@@ -56,9 +56,6 @@ Sample State
       }
     }
   },
-  ui: {
-    loading: true/false
-  },
   errors: {
     login: ["Incorrect username/password combination"],
   },
@@ -66,6 +63,6 @@ Sample State
     id: 57,
     username: "blue_hawk",
     img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
-  }
+  
 }
 ```
